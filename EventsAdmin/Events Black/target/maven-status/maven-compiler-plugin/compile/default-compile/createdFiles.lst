@@ -1,0 +1,12 @@
+com\eventsadmin\filters\AuthFilter.class
+com\eventsadmin\repositories\EventRepository.class
+com\eventsadmin\controllers\EventsServlet.class
+com\eventsadmin\controllers\LoginServlet.class
+com\eventsadmin\filters\AdminFilter.class
+com\eventsadmin\controllers\AdminDeleteEventServlet.class
+com\eventsadmin\controllers\RegisterServlet.class
+com\eventsadmin\models\Event.class
+com\eventsadmin\models\User.class
+com\eventsadmin\repositories\UserRepository.class
+com\eventsadmin\controllers\AdminEventsServlet.class
+com\eventsadmin\controllers\LogoutServlet.class
